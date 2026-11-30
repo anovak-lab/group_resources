@@ -260,17 +260,17 @@ computer by typing out a different destination.
 scp ajnovak2@pinchot.npre.illinois.edu:/home/anovak/a_file.txt projects/group_resources
 ```
 
-The above command transfers a file from the remote computer to your local computer. For the other way
+To copy an entire directory, pass the `-r` flag and the name of the directory,
+
+```
+scp -r ajnovak2@pinchot.npre.illinois.edu:/home/anovak/folder .
+```
+
+The above commands transfer files from the remote computer to your local computer. For the other way
 around,
 
 ```
 scp a_different_file.txt ajnovak2@pinchot.npre.illinois.edu:/home/anovak
-```
-
-Note that you can recursively copy entire directories with a wildcard symbol and the `-r` recusive symbol,
-
-```
-scp -r 'ajnovak2@pinchot.npre.illinois.edu:/home/ajnovak2/tritium-foam/coupling/coupled2/*' .
 ```
 
 ### Loading Modules
